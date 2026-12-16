@@ -32,3 +32,6 @@ frontend_bin.go
 *.out
 
 dist/
+
+# Playwright output (screenshots and traces of failed tests)
+tests/pw-out/
